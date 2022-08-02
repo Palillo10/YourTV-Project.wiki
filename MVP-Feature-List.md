@@ -21,7 +21,7 @@
 * Logged in users can edit or delete their comments.
 * All users can read comments. 
 
-#Bonus
+# Bonus
 
 ## Search Bar
 * All users can use a search bar to search for a specific channel or a specific video.
