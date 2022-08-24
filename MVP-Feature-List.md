@@ -1,11 +1,12 @@
 # MVP Features
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. Users (full CRUD)/New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (i.e. commenting).
 * Logged in users are redirected to their channel page.
 * Logged out users are redirected to the splash page displaying trending videos.
+* Logged in users can update their user information and delete their account.
 
 
 ## 2. Hosting on Heroku
@@ -20,6 +21,7 @@
 * Logged in users can create comments on specific videos.
 * Logged in users can edit or delete their comments.
 * All users can read comments. 
+
 
 # Bonus
 
